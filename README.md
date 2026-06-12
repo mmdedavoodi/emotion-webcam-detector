@@ -55,7 +55,3 @@ python src/image_demo.py assets/dicaprio.png --output output.png
 
 The model is a TorchScript CNN that receives a `1 x 3 x 48 x 48` image tensor and returns logits for 7 emotion classes.
 
-## Notes
-
-- Do not upload `__pycache__`, `.pyc` files, virtual environments, or compressed `.rar` backups.
-- Replace sample images with images you own or images that have a clear license before publishing the repository publicly.
